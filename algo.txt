@@ -1,0 +1,6 @@
+Algorithm
+Start
+Read two numbers a and b
+Calculate result = a × b
+Display result
+Stop
