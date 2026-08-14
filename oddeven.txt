@@ -1,0 +1,16 @@
+        START
+          |
+          v
+     Input Number
+          |
+          v
+    Is Number % 2 = 0?
+       /         \
+     Yes          No
+      |            |
+      v            v
+  Print "Even"  Print "Odd"
+       \          /
+        \        /
+          v
+         STOP
