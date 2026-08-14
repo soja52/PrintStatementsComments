@@ -1,0 +1,17 @@
+       START
+         |
+         v
+   Input A and B
+         |
+         v
+     Is A > B?
+      /     \
+    Yes      No
+     |        |
+     v        v
+  Print A   Print B
+ "is greater" "is greater"
+     \        /
+      \      /
+        v
+       STOP
