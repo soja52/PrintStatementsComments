@@ -1,0 +1,15 @@
+Python Platform
+A Python platform is the environment used to write, run, and test Python programs. Some common platforms are:
+
+IDLE – Python's built-in development environment.
+VS Code – A popular code editor for Python programming.
+PyCharm – An IDE designed for software development.
+Jupyter Notebook – Useful for learning, data analysis, and experiments.
+Google Colab – A browser-based platform for running Python code.
+Features of Python
+Easy and readable syntax
+Free and open-source
+Cross-platform
+Supports object-oriented programming
+Large collection of libraries
+Used in web development, AI, data science, automation, and more
